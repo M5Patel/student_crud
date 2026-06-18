@@ -1,0 +1,4 @@
+Get => server se data fetch karvana ho tab use karte hai 
+post => jab hume server pe data bhejna hota hai tab use karte hai
+patch => jab hume server pe data update karna hota hai tab use karte hai
+delete => jab hume server se data delete karna hota hai tab use karte hai
